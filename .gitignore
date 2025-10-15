@@ -1,0 +1,5 @@
+# Ignore system files
+*.log
+*.tmp
+vendor/
+node_modules/
